@@ -1,0 +1,3 @@
+# Only needed for the original CUDA rasterizer.
+ninja>=1.11
+gsplat==1.5.3

@@ -1,0 +1,5 @@
+-r requirements-cuda.txt
+lpips==0.1.4
+DISTS-pytorch==0.1
+timm==1.0.20
+sharp @ git+https://github.com/apple/ml-sharp.git@1eaa046834b81852261262b41b0919f5c1efdd2e

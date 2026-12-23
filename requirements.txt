@@ -1,0 +1,24 @@
+# Install torch + torchvision first. Install DA3 with --no-deps as in README.
+numpy==1.26.4
+opencv-python==4.11.0.86
+pillow>=10
+pillow-heif
+einops>=0.8
+addict==2.4.0
+omegaconf>=2.3
+pyyaml>=6
+huggingface-hub==0.35.3
+safetensors>=0.6,<1
+trimesh>=4
+pycolmap>=3.11
+evo>=1.31
+e3nn==0.5.8
+tqdm>=4.65
+moviepy==1.0.3
+decorator==4.4.2
+imageio>=2.30
+imageio-ffmpeg>=0.5
+plyfile>=1.0,<1.1.3
+matplotlib>=3.8
+scipy>=1.12
+requests>=2.30

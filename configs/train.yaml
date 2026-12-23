@@ -1,0 +1,27 @@
+# Original two-GPU experiment. All paths below are repository-relative.
+data: datasets/hypersim
+output: outputs/train
+da3: weights/da3
+sharp: weights/sharp_2572gikvuh.pt
+seed: 20260817
+world_size: 2
+training_pairs: 10214
+validation_pairs: 250
+epochs: 9
+warmup_steps: 766
+cosine_epochs: 3
+peak_lr: 0.00001
+min_lr: 0.000002
+weight_decay: 0.0001
+loss:
+  source_rgb: 0.50
+  source_alpha: 0.10
+  source_gt_depth: 0.05
+  target_rgb: 1.00
+  target_edge: 0.10
+  lpips: 0.10
+  dists: 0.20
+  target_gt_depth: 0.05
+  teacher_rgb: 0.50
+  teacher_alpha: 0.20
+  outfrustum_alpha: 0.10
